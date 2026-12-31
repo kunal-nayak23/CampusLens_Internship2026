@@ -1,0 +1,8 @@
+SYNTHETIC SAMPLE - Example Institute of Technology - Central Library Rules (test data, not official)
+
+Library timings: Monday to Saturday, 8:00 am to 8:00 pm. Closed on Sundays and public holidays.
+
+Borrowing: undergraduate students may borrow 4 books for 14 days; postgraduate students 6 books.
+A fine of Rs 2 per day is charged for late returns.
+
+The digital library on the first floor has 20 computers for e-journals and NPTEL videos.
